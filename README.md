@@ -1,4 +1,2 @@
-Download Aplikasinya di Bagian Releases (di bawah)
-<img width="720" height="1605" alt="1000334128" src="https://github.com/user-attachments/assets/20b0d9c6-4577-446a-a87c-5c7dcdac029e" />
-<img width="720" height="1605" alt="1000334129" src="https://github.com/user-attachments/assets/c33fa2b9-6d8b-4048-a8ca-1f8b5b22a4b0" />
-
+Download Aplikasinya di Bagian Releases (di bawah)<img width="720" height="1605" alt="1000334283" src="https://github.com/user-attachments/assets/0c461bf1-ebd5-410c-b2a6-c917ef916d18" />
+<img width="720" height="1605" alt="1000334284" src="https://github.com/user-attachments/assets/00976073-9876-4290-989d-df16722ebd5b" />
